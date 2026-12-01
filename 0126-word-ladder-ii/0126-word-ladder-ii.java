@@ -45,9 +45,7 @@ class Solution {
                             continue;
                         }
 
-                        parent
-                                .computeIfAbsent(next, k -> new ArrayList<>())
-                                .add(curr);
+                        parent.computeIfAbsent(next, k -> new ArrayList<>()).add(curr);
 
                         if (next.equals(endWord)) {
                             found = true;
